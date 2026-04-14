@@ -12,7 +12,7 @@ llama_cpp_low = { path = "../llama-cpp-low" }
 log = "0.4.20"
 rllm = { path = "../rllm-base" }
 aicirt = { path = "../../aicirt" }
-rand = "0.8.5"
+rand = "0.9.3"
 
 [[bin]]
 name = "rllm-llamacpp"
